@@ -6,7 +6,7 @@ The usage on other platforms is not carefully tested, thus we only provide some 
 In all, COPT depends on three third party libraries: BLAS, LAPACK and SparseSuite and COPT itself only needs header files. 
 </p>
 ## Os X
-<p style="text-align: justify;">
+<p style="text-align: justify;color:red;">
 Fortunately, BLAS and LAPACK are built-in libraries in Os X. The only thing you have to do before using COPT is to install SparseSuite. At first if you do not have command line tool you can download and install it from App Store. Then you download the source code of SuiteSparse on http://faculty.cse.tamu.edu/davis/suitesparse.html. You can install it based on the guide of SuiteSparse. Here we introduce our procedure. First we rename the “SuiteSparse_config_mac.mk” to “SuiteSparse_config.mk” in the dictionary 'SuiteSparse-config' and then we type make and sudo make install in terminal. After that SuiteSparse is successfully installed. To use COPT, you just need to contain the path of 'include' in COPT and include the file 'Core' in your project. 
 </p>
 ## Linux Ubuntu
